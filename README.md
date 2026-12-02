@@ -1,4 +1,4 @@
-# Carolina Lobato — Personal Academic Website
+# Personal Website
 
 Source code for my personal academic website, live at **[cbclobato.github.io](https://cbclobato.github.io)**.
 
@@ -11,14 +11,14 @@ Built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://
 | Path | Purpose |
 | --- | --- |
 | `index.html` | **About** page (bio & portrait) |
-| `projects.md` & `_data/projects.yml` | **Projects** page and structured project entries |
-| `teaching.md` | **Teaching** page (course overview) |
+| `projects.md` & `_data/projects.yml` | **Projects** project entries |
+| `teaching.md` | **Teaching** page (courses overview) |
 | `publications.md` | **Publications** list |
 | `cv.md` | **CV** page (embeds `assets/CV26_CL.pdf`) |
 | `blog.md` & `_posts/` | **Blog** index and Markdown posts (`YYYY-MM-DD-slug.md`) |
-| `gallery.md` & `_data/gallery.yml` | **Gallery** page (topic-based photo viewer & slideshow) |
+| `gallery.md` & `_data/gallery.yml` | **Gallery** page (photo viewer & slideshow) |
 | `contact.md` | **Contact** details and location map |
-| `assets/` | Images, logos, PDFs, and topic photo folders (e.g., `assets/seedcon/`) |
+| `assets/` | Images, logos, PDFs |
 | `_config.yml` | Site-wide Jekyll configuration, metadata, and social links |
 | `_includes/` & `_layouts/` | Shared header, navigation bar, footer, and page templates |
 | `_sass/` | Theme stylesheets (colors, typography, responsive layout) |
