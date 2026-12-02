@@ -199,7 +199,7 @@ order: 8
   <section class="gallery-topic" data-gallery-topic="{{ topic.id }}">
     <h3 class="gallery-topic__title">{{ topic.title }}</h3>
     {% if topic.description %}
-    <p class="gallery-topic__desc">{{ topic.description }}</p>
+    <p class="gallery-topic__desc">{{ topic.description | markdownify | remove: '<p>' | remove: '</p>' }}</p>
     {% endif %}
 
     {% if photo_count > 0 %}

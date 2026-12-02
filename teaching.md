@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Teaching
-order: 5
+order: 3
 ---
 
 ### M2216: Applied Microbial Ecology and Genomics
