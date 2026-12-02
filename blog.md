@@ -1,7 +1,7 @@
 ---
 layout: home
-title: Research Highlights
-order: 5
+title: Blog
+order: 6
 ---
 
 <br>

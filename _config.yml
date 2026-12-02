@@ -32,7 +32,7 @@ linkedin: carolina-lobato
 
 # Pagination
 paginate: 5
-paginate_path: research/page:num
+paginate_path: blog/page:num
 
 # Collections
 collections:
