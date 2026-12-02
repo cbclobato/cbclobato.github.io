@@ -1,0 +1,44 @@
+# Research projects — add a new block below to list an ongoing or finished project.
+# Ongoing projects appear first if placed at the top of this file.
+#
+# Template:
+# - id: project-slug
+#   title: "Project Name"
+#   subtitle: "Full Descriptive Project Title"
+#   period: "2026–present"
+#   status: ongoing                  # ongoing | finished
+#   looking_for_students: true       # true | false
+#   students_note: "Open for B.Sc. / M.Sc. thesis students — feel free to reach out!"
+#   summary: >
+#     Two to three sentences explaining the scientific motivation, approach, and goals.
+#   image: /assets/project-image.png
+#   image_alt: "Short description of image"
+#   milestones:
+#     - "Key milestone, deliverable, or [publication link](https://doi.org/...)."
+#   funding: "Funded by ... in collaboration with ..."
+#   funding_logo: /assets/funder-logo.png
+#   funding_logo_alt: "Funder logo"
+#   keywords:
+#     - Keyword 1
+#     - Keyword 2
+
+- id: cannabiom
+  title: "CannaBiom"
+  subtitle: "Combination of Endophytes with Functional Biopolymers (HydroDots) for Improved Cannabis Cultivation"
+  period: "2021–2024"
+  status: finished
+  looking_for_students: false
+  summary: >
+    Intensive selective breeding has made modern *Cannabis* cultivars more vulnerable to biotic and abiotic stresses, in part due to reduced genetic and microbial diversity. CannaBiom explored naturally occurring *Cannabis* seed endophytes—co-evolved microbes transmitted across plant generations—as a sustainable, bio-based alternative to synthetic inputs. Combining microbiome profiling, targeted microbial cultivation, and biodegradable, water-retaining biopolymer carriers (**HydroDots**), the project investigated how beneficial seed-associated bacteria can be recovered, delivered, and applied to strengthen crop health and productivity.
+  image: /assets/cannabiom2.png
+  image_alt: "Seed 2.0 concept combining seed endophytes with biodegradable HydroDots microbiome carriers"
+  funding: >
+    Funded by the Austrian Research Promotion Agency ([FFG — Project CannaBiom](https://projekte.ffg.at/projekt/a08e433e-f36b-1410-85f3-00d3c07d99bb)) under the Bridge Program (32nd Call for Proposals, Bridge 1; 37 months, Jan 2021–Jan 2024). Coordinated by the Institute of Environmental Biotechnology, Graz University of Technology (TU Graz), in collaboration with **HydroUnity QLabs GmbH**.
+  funding_logo: /assets/ffg_logo_de.png
+  funding_logo_alt: "FFG Austrian Research Promotion Agency logo"
+  keywords:
+    - Cannabis
+    - Seed microbiome
+    - Endophytes
+    - Biopolymers
+    - Sustainable plant cultivation
