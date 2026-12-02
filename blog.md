@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Blog
-order: 6
+order: 7
 ---
 
 <br>
