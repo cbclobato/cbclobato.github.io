@@ -1,0 +1,24 @@
+# Gallery topics — add a new block below whenever you want to add a topic.
+#
+# Template:
+# - id: unique-topic-slug
+#   title: "Topic Title"
+#   description: "A short description of the event or research moment."
+#   photos:
+#     - src: /assets/folder/photo1.jpg
+#       alt: "Brief description of photo 1"
+#     - src: /assets/folder/photo2.jpg
+#       alt: "Brief description of photo 2"
+
+- id: seedcon-2026
+  title: "SeedCon 2026 — Potsdam, Germany"
+  description: "Highlights from this year’s SeedCon conference in Potsdam, where I had the pleasure of presenting my work, joining inspiring discussions, and reconnecting with wonderful friends and colleagues—including fellow members of the Seed Microbiome Working Group (SMWG)."
+  photos:
+    - src: /assets/seedcon/session8_2.jpeg
+      alt: "Group photo with friends and SMWG colleagues at SeedCon 2026 in Potsdam"
+    - src: /assets/seedcon/session8_1.jpeg
+      alt: "SeedCon 2026 session group photo in front of the SeedCon and ATB banners"
+    - src: /assets/seedcon/session8_3.jpeg
+      alt: "Interactive roundtable discussion during SeedCon 2026"
+    - src: /assets/seedcon/dinner_day1.jpeg
+      alt: "Conference dinner with friends and SMWG members on the first evening of SeedCon 2026"
