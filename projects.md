@@ -155,6 +155,14 @@ order: 2
     padding: 0;
   }
 
+  .project-funding__logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
   .project-funding__logo {
     flex-shrink: 0;
     background: #ffffff;
@@ -165,8 +173,10 @@ order: 2
 
   .project-funding__logo img {
     display: block;
-    width: 110px;
-    height: auto;
+    width: auto;
+    height: 38px;
+    max-width: 160px;
+    object-fit: contain;
   }
 
   .project-keywords {
@@ -241,7 +251,15 @@ order: 2
       <div class="project-funding__text">
         <strong>Funding &amp; Partners:</strong> {{ project.funding | markdownify | remove: '<p>' | remove: '</p>' }}
       </div>
-      {% if project.funding_logo %}
+      {% if project.funding_logos and project.funding_logos.size > 0 %}
+      <div class="project-funding__logos">
+        {% for logo in project.funding_logos %}
+        <div class="project-funding__logo">
+          <img src="{{ site.baseurl }}{{ logo.src }}" alt="{{ logo.alt | default: 'Funding agency logo' | escape }}" />
+        </div>
+        {% endfor %}
+      </div>
+      {% elsif project.funding_logo %}
       <div class="project-funding__logo">
         <img src="{{ site.baseurl }}{{ project.funding_logo }}" alt="{{ project.funding_logo_alt | default: 'Funding agency logo' | escape }}" />
       </div>

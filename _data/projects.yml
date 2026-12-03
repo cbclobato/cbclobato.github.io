@@ -22,6 +22,28 @@
 #     - Keyword 1
 #     - Keyword 2
 
+- id: ont-seed-metagenomics
+  title: "Improved ONT Long-read Metagenome Profiling in Seeds"
+  period: "2026–present"
+  status: ongoing
+  looking_for_students: false
+  summary: >
+    Seed-associated microbiomes play key roles in germination, early plant development, and stress resilience, yet remain challenging to profile via shotgun metagenomics due to low microbial biomass, abundant host DNA, and complex plant matrices. This project develops and benchmarks reproducible workflows to recover microbial genomes from seeds and mucilage fractions.
+  funding: >
+    Funded by the **Strategic Research Fund (SFF)** of Heinrich Heine University Düsseldorf (HHU). Conducted at the [Institute for Biological Data Science](https://www.biological-data-science.hhu.de/), HHU, hosted by **Prof. Dr. Björn Usadel**.
+  funding_logos:
+    - src: /assets/hhu_logo_mobil.png
+      alt: "Heinrich Heine University Düsseldorf (HHU) logo"
+    - src: /assets/csm_SFF_Banner_ff79baeee4.jpg
+      alt: "Strategischer ForschungsFonds (SFF) logo"
+  keywords:
+    - Camelina sativa
+    - Seed microbiome
+    - Seed mucilage
+    - Long-read metagenomics
+    - Oxford Nanopore (ONT)
+    - Host DNA depletion
+
 - id: cannabiom
   title: "CannaBiom"
   subtitle: "Combination of Endophytes with Functional Biopolymers (HydroDots) for Improved Cannabis Cultivation"

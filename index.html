@@ -5,25 +5,35 @@ order: 1
 ---
 
 <style>
+  .article--page {
+    width: 100%;
+  }
+
   .about-layout {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
+    gap: 1.75rem;
     margin-top: 1.5rem;
   }
 
   .about-photo {
     width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    object-fit: cover;
+    height: auto;
+    border-radius: 14px;
     flex-shrink: 0;
     display: block;
+    border: 1px solid rgba(70, 65, 42, 0.16);
+    box-shadow: 0 8px 22px rgba(70, 65, 42, 0.09);
   }
 
   .about-text p {
     text-align: justify;
+  }
+
+  .about-text p:first-child {
+    margin-top: 0;
+    padding-top: 0;
   }
 
   .about-text p:last-child {
@@ -34,13 +44,12 @@ order: 1
     .about-layout {
       flex-direction: row;
       align-items: flex-start;
-      gap: 36px;
+      gap: 2.25rem;
     }
 
     .about-photo {
-      width: 240px;
-      height: 240px;
-      margin-top: 0.4rem;
+      width: 250px;
+      margin-top: 0.25rem;
     }
   }
 </style>
