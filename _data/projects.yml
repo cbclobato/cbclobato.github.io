@@ -30,7 +30,7 @@
   summary: >
     Seed-associated microbiomes play key roles in germination, early plant development, and stress resilience, yet remain challenging to profile via shotgun metagenomics due to low microbial biomass, abundant host DNA, and complex plant matrices. This project develops and benchmarks reproducible workflows to recover microbial genomes from seeds and mucilage fractions.
   funding: >
-    Funded by the **Strategic Research Fund (SFF)** of Heinrich Heine University Düsseldorf (HHU). Conducted at the [Institute for Biological Data Science](https://www.biological-data-science.hhu.de/), HHU, hosted by **Prof. Dr. Björn Usadel**.
+    Funded by the **Strategic Research Fund (SFF)** of Heinrich Heine University Düsseldorf (HHU).
   funding_logos:
     - src: /assets/hhu_logo_mobil.png
       alt: "Heinrich Heine University Düsseldorf (HHU) logo"
